@@ -1,17 +1,25 @@
-# hibmat_portal
+# HIBMAT Portal
 
-A new Flutter project.
+A Flutter and Supabase academic results management MVP for students, teachers and administrators.
 
-## Getting Started
+## Setup
 
-This project is a starting point for a Flutter application.
+```text
+flutter pub get
+cd tool/splash_generator
+dart pub get
+cd ../..
+dart run tool/splash_generator/bin/create.dart
+flutter analyze
+flutter test
+flutter run
+```
 
-A few resources to get you started if this is your first Flutter project:
+The splash generator is isolated from the app dependencies because its image
+processing dependency conflicts with the Excel package's archive dependency.
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+Apply the SQL files in `supabase/migrations` in filename order in the Supabase SQL editor before running the application. Optionally run `supabase/seed/demo_seed.sql` to create demonstration academic data.
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+Supabase client configuration is in `.env.example` and `lib/core/config/supabase_config.dart`. Pass compile-time values with `--dart-define` if the deployment environment does not use the bundled demo defaults.
+
+See `docs/HIBMAT_PORTAL_HANDOVER.md` for architecture, database, RLS, authentication, workflow and manual setup instructions.

@@ -1,0 +1,9 @@
+name: hibmat_splash_generator
+description: Isolated tooling for generating HIBMAT native splash resources.
+publish_to: none
+
+environment:
+  sdk: ^3.13.2
+
+dependencies:
+  flutter_native_splash: ^2.4.8

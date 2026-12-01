@@ -1,0 +1,10 @@
+flutter_native_splash:
+  color: "#FFFFFF"
+  image: assets/images/hibmat_logo.png
+  android_gravity: center
+  ios_content_mode: center
+  web: true
+  web_image_mode: center
+  android_12:
+    color: "#FFFFFF"
+    image: assets/images/hibmat_logo.png
